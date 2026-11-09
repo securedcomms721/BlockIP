@@ -990,3 +990,5 @@
 180.194.192.94
 # November 6, 2026
 180.194.192.94
+# Starlink - high traffic and found malicious on abuseipdb
+150.228.183.253
